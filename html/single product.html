@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/single product.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+<body>
+         <header>
+  <!-- Info Top Bar -->
+<div class="info">
+  <div class="info-container">
+    <div class="text">
+      <i class="fa fa-phone"></i>
+      <span>+1235 2355 98</span>
+    </div>
+    <div class="text">
+      <i class="fa fa-paper-plane"></i>
+      <span>YOUREMAIL@EMAIL.COM</span>
+    </div>
+    <div class="text">
+      <span>3–5 BUSINESS DAYS DELIVERY & FREE RETURNS</span>
+    </div>
+  </div>
+</div>
+
+
+
+  <!-- Navigation Bar -->
+  <section class="Navbar" style="background-color: white;">
+<div class="container">
+  <a href="/index.html" class="link">VEGEFOODS</a>
+
+  <button class="menu-toggle"><i class="fas fa-bars"></i> MENU</button>
+
+  <nav class="mobile-nav">
+    <a href="/index.html">HOME</a>
+    <div class="dropdown">
+      <a href="#">SHOP <i class="fas fa-caret-down"></i></a>
+      <div class="dropdown-menu">
+        <a href="/html/shop.html">Shop</a>
+        <a href="/html/wishlist.html">Wishlist</a>
+        <a href="/html/single product.html">Single Product</a>
+        <a href="/html/cart.html">Cart</a>
+        <a href="/html/Checkout.html">Checkout</a>
+      </div>
+    </div>
+    <a href="/html/About.html">ABOUT</a>
+    <a href="/html/Blog.html">BLOG</a>
+    <a href="/html/contact.html">CONTACT</a>
+    <a href="/html/cart.html" class="cart"><i class="fas fa-shopping-cart"></i> [0]</a>
+  </nav>
+
+
+<script>
+  document.querySelector(".menu-toggle").addEventListener("click", function () {
+    document.querySelector(".mobile-nav").classList.toggle("show");
+  });
+</script>
+</div>
+  </section>
+</header>
+<main>
+    <section class="background">
+  <br><br><br><br><br>
+  <div class="text animate-up">
+    <a href="/index.html">HOME PRODUCT</a>
+    <br>
+    <p>PRODUCT SINGLE</p>
+  </div>
+  <h1 class="animate-up">PRODUCT SINGLE</h1>
+  <br><br><br><br><br><br><br>
+  <script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('animate-up');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.2 });
+
+  document.querySelectorAll('.animate-up').forEach(el => {
+    observer.observe(el);
+  });
+</script>
+    </section>
+    <br><br>
+    <section class="product-container animate-up">
+  <section class="product-container">
+  <img src="/Pictures/Bell pepper.jpg" alt="Bell-pepper" class="product-image">
+  
+  <div class="bell-papper">
+    <h1>Bell Pepper</h1>
+
+    <div class="rating">
+        <span class="rating-number">5.0</span>
+        <span class="stars">★★★★★</span>
+        <span class="rating-count">100 Rating</span>
+        <span class="sold-count">500 Sold</span>
+    </div>
+
+    <div class="price">$120.00</div>
+
+    <p class="description" style="color: black;">
+        A small river named Duden flows by their place and supplies it with <br>the necessary regelialia. It is a paradisematic country, in which<br> roasted parts of sentences fly into your mouth. Text should turn<br> around and return to its own, safe country. But nothing the copy<br> said could convince her and so it didn’t take long until.
+    </p>
+
+    <hr>
+
+    <div class="size-label">SMALL</div>
+
+    <div class="quantity-selector">
+        <button class="quantity-btn">-</button>
+        <input type="text" class="quantity-value" value="1" readonly>
+        <button class="quantity-btn">+</button>
+    </div>
+
+    <div class="availability">600 kg available</div>
+
+    <button class="add-to-cart">Add to Cart</button>
+  </div>
+</section>
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('animate-up');
+        observer.unobserve(entry.target); // Remove if you want it to trigger only once
+      }
+    });
+  });
+
+  document.querySelectorAll('.product-container').forEach(el => {
+    observer.observe(el);
+  });
+</script>
+
+</section>
+
+    
+<section class="Featured-products">
+  <div class="texts">
+  <label>Products</label>
+  <H2>Related Products</H2>
+  <pre>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</pre>
+  </div>
+  <br>
+    <div class="grid-container">
+
+  <div class="card">
+    <div class="discount-badge">30%</div>
+    <img src="/Pictures/Bell pepper.jpg" alt="Bell Pepper">
+    <h3>BELL PEPPER</h3>
+    <p><span class="old-price">$120.00</span><span class="price">$80.00</span></p>
+  </div>
+
+  <div class="card">
+    <img src="/Pictures/Strawberry.jpg" alt="Strawberry">
+    <h3>STRAWBERRY</h3>
+    <p class="price">$120.00</p>
+  </div>
+
+  <div class="card">
+    <img src="/Pictures/Green Beans.jpg" alt="Green Beans">
+    <h3>GREEN BEANS</h3>
+    <p class="price">$120.00</p>
+  </div>
+
+  <div class="card">
+    <img src="/Pictures/Purple Cabbage.jpg" alt="Purple Cabbage">
+    <h3>PURPLE CABBAGE</h3>
+    <p class="price">$120.00</p>
+  </div>
+</div>
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.animationPlayState = 'running';
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.card').forEach(card => {
+    card.style.animationPlayState = 'paused';
+    observer.observe(card);
+  });
+</script>
+
+</section>
+<section class="newsletter-section">
+  <div class="newsletter-container">
+    <div class="newsletter-text">
+      <h2>Subscribe to our Newsletter</h2>
+      <p>Get e-mail updates about our latest shops and special offers</p>
+    </div>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Enter email address" required />
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+ </main>
+ <footer>
+    <div class="footer-container">
+        <!-- About Section -->
+        <div class="footer-section about">
+            <h3>Vegefoods</h3>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <!-- Menu Section -->
+        <div class="footer-section">
+            <h3>Menu</h3>
+            <ul>
+                <li><a href="#" >Shop</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Journal</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Help Section -->
+        <div class="footer-section">
+            <h3>Help</h3>
+            <ul>
+                <li><a href="#">Shipping Information</a></li>
+                <li><a href="#">Returns & Exchange</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="footer-section">
+            <h3>Have a Question?</h3>
+            <ul>
+                <li><i class="fa fa-map-marker"></i> 203 Fake St. Mountain View, San Francisco, California, USA</li>
+                <li><i class="fa fa-phone"></i> +2 392 3929 210</li>
+                <li><i class="fa fa-envelope"></i> info@yourdomain.com</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="copyright">
+        <p style="color: black;">Copyright ©2025 All rights reserved | This template is made with <i class="fa fa-heart"></i> by <a href="#">Colorlib</a></p>
+    </div>
+</footer>
+
+</body>
+</html>

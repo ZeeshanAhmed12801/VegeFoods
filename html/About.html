@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/About.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+
+</head>
+<body>
+     <header>
+  <!-- Info Top Bar -->
+  <div class="info">
+  <div class="info-container">
+    <div class="text">
+      <i class="fa fa-phone"></i>
+      <span>+1235 2355 98</span>
+    </div>
+    <div class="text">
+      <i class="fa fa-paper-plane"></i>
+      <span>YOUREMAIL@EMAIL.COM</span>
+    </div>
+    <div class="text">
+      <span>3–5 BUSINESS DAYS DELIVERY & FREE RETURNS</span>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Navigation Bar -->
+  <section class="Navbar" style="background-color: white;">
+    <div class="container">
+  <a href="/index.html" class="link">VEGEFOODS</a>
+
+  <button class="menu-toggle"><i class="fas fa-bars"></i> MENU</button>
+
+  <nav class="mobile-nav">
+    <a href="/index.html">HOME</a>
+    <div class="dropdown">
+      <a href="#">SHOP <i class="fas fa-caret-down"></i></a>
+      <div class="dropdown-menu">
+        <a href="/html/shop.html">Shop</a>
+        <a href="/html/wishlist.html">Wishlist</a>
+        <a href="/html/single product.html">Single Product</a>
+        <a href="/html/cart.html">Cart</a>
+        <a href="/html/Checkout.html">Checkout</a>
+      </div>
+    </div>
+    <a href="/html/About.html">ABOUT</a>
+    <a href="/html/Blog.html">BLOG</a>
+    <a href="/html/contact.html">CONTACT</a>
+    <a href="/html/cart.html" class="cart"><i class="fas fa-shopping-cart"></i> [0]</a>
+  </nav>
+
+
+<script>
+  document.querySelector(".menu-toggle").addEventListener("click", function () {
+    document.querySelector(".mobile-nav").classList.toggle("show");
+  });
+</script>
+</div>
+  </section>
+</header>
+<main>
+    <section class="background">
+  <br><br><br><br><br>
+  <div class="text animate-up">
+    <a href="/index.html">HOME</a>
+    <p>ABOUT US</p>
+  </div>
+  <h1 class="animate-up">ABOUT US</h1>
+  <br><br><br><br><br><br><br>
+  <script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('animate-up');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.2 });
+
+  document.querySelectorAll('.animate-up').forEach(el => {
+    observer.observe(el);
+  });
+</script>
+
+    </section>
+    <section class="background-color">
+      <section class="hero-section">
+  <div class="hero-container">
+    <!-- Left side image -->
+    <div class="hero-image">
+      <img src="/Pictures/about.jpg" alt="Shopping woman">
+      <div class="play-button">&#9658;</div>
+    </div>
+
+    <!-- Right side text -->
+    <div class="hero-content">
+      <h1 style="color: black;">Welcome to Vegefoods an <br> eCommerce website</h1>
+      <p>
+        Far far away, behind the word mountains, far from the countries Vokalia and
+        Consonantia, there live the blind texts. Separated they live in Bookmarksgrove
+        right at the coast of the Semantics, a large language ocean.
+      </p>
+      <br />
+      <p>
+        But nothing the copy said could convince her and so it didn’t take long until a
+        few insidious Copy Writers ambushed her, made her drunk with Longe and Parole
+        and dragged her into their agency, where they abused her for their.
+      </p>
+      <br>
+      <a href="#" class="shop-button">Shop now</a>
+    </div>
+  </div>
+</section>
+
+    </section>
+    <section class="newsletter-section">
+  <div class="newsletter-container">
+    <div class="newsletter-text">
+      <h2>Subscribe to our Newsletter</h2>
+      <p>Get e-mail updates about our latest shops and special offers</p>
+    </div>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Enter email address" required />
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+<section class="counter-section" id="counter-section">
+  <div class="counter-container">
+    <div class="counter-box">
+      <h2 class="counter" data-target="10000">0</h2>
+      <p>HAPPY CUSTOMERS</p>
+    </div>
+    <div class="counter-box">
+      <h2 class="counter" data-target="100">0</h2>
+      <p>BRANCHES</p>
+    </div>
+    <div class="counter-box">
+      <h2 class="counter" data-target="1000">0</h2>
+      <p>PARTNER</p>
+    </div>
+    <div class="counter-box">
+      <h2 class="counter" data-target="100">0</h2>
+      <p>AWARDS</p>
+    </div>
+  </div>
+</section>
+<script>
+  let countersStarted = false;
+
+  function animateCounters() {
+    const counters = document.querySelectorAll('.counter');
+
+    counters.forEach(counter => {
+      const target = +counter.getAttribute('data-target');
+      let current = 0;
+      const increment = target / 200; // speed: smaller = slower
+
+      const updateCounter = () => {
+        current += increment;
+        if (current < target) {
+          counter.textContent = Math.floor(current);
+          requestAnimationFrame(updateCounter);
+        } else {
+          counter.textContent = target;
+        }
+      };
+
+      updateCounter();
+    });
+  }
+
+  // Detect when in view
+  function checkIfInView() {
+    const section = document.getElementById('counter-section');
+    const rect = section.getBoundingClientRect();
+    const isInView = rect.top < window.innerHeight && rect.bottom >= 0;
+
+    if (isInView && !countersStarted) {
+      animateCounters();
+      countersStarted = true;
+    }
+  }
+
+  window.addEventListener('scroll', checkIfInView);
+</script>
+<br><br>
+<section class="Testimony">
+  <label class="Testimony-labell">Testimony</label>
+  <h2 class="our">Our satisfied customer says</h2>
+  <pre class="Featured">Far far away, behind the word mountains, far from the countries Vokalia and 
+            Consonantia, there live the blind texts. Separated they live in</pre>
+            <section class="testimonial-section">
+  <div class="testimonial-slider" id="testimonialSlider">
+    <!-- Group 1 -->
+    <div class="testimonial-group">
+      <div class="testimonial">
+        <img src="/Pictures/customer_2.jpg" alt="customer">
+        <div class="quote">“</div>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. </p>
+        <h4>Garreth Smith</h4>
+        <span>INTERFACE DESIGNER</span>
+      </div>
+      <div class="testimonial">
+        <img src="/Pictures/customer_3.jpg" alt="customer">
+        <div class="quote">“</div>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. </p>
+        <h4>Garreth Smith</h4>
+        <span>UI DESIGNER</span>
+      </div>
+      <div class="testimonial">
+        <img src="/Pictures/customer_1.jpg" alt="customer">
+        <div class="quote">“</div>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. </p>
+        <h4>Garreth Smith</h4>
+        <span>WEB DEVELOPER</span>
+      </div>
+    </div>
+
+    <!-- Group 2 -->
+    <div class="testimonial-group">
+      <div class="testimonial">
+        <img src="/Pictures/customer_2.jpg" alt="customer">
+        <div class="quote">“</div>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. </p>
+        <h4>Garreth Smith</h4>
+        <span>INTERFACE DESIGNER</span>
+      </div>
+      <div class="testimonial">
+        <img src="/Pictures/customer_1.jpg" alt="customer">
+        <div class="quote">“</div>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. </p>
+        <h4>Garreth Smith</h4>
+        <span>SYSTEM ANALYST</span>
+      </div>
+      <div class="testimonial">
+        <img src="/Pictures/customer_1.jpg" alt="customer">
+        <div class="quote">“</div>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. </p>
+        <h4>Garreth Smith</h4>
+        <span>MARKET MANAGER</span>
+      </div>
+    </div>
+  </div>
+  <!-- Pagination Dots -->
+  <div class="dots" id="dotsContainer">
+    <span class="dot active" onclick="showSlide(0)"></span>
+    <span class="dot" onclick="showSlide(1)"></span>
+  </div>
+</section>
+<script>
+  const slider = document.getElementById("testimonialSlider");
+  const dots = document.querySelectorAll(".dot");
+
+  function showSlide(index) {
+    const groupWidth = document.querySelector(".testimonial-group").offsetWidth;
+    slider.style.transform = `translateX(-${index * groupWidth}px)`;
+
+    dots.forEach(dot => dot.classList.remove("active"));
+    dots[index].classList.add("active");
+  }
+
+  // Make it responsive when resized
+  window.addEventListener("resize", () => {
+    const activeIndex = [...dots].findIndex(dot => dot.classList.contains("active"));
+    showSlide(activeIndex);
+  });
+</script>
+</section>
+<br><br>
+<section class="features-section">
+  <div class="feature-box">
+    <div class="icon-circle pink">
+      <img src="/Pictures/free shipping.png" alt="Free Shipping">
+    </div>
+    <h4>FREE SHIPPING</h4>
+    <p>ON ORDER OVER $100</p>
+  </div>
+
+  <div class="feature-box">
+    <div class="icon-circle beige">
+      <img src="Pictures/Always fresh.png" alt="Always Fresh">
+    </div>
+    <h4>ALWAYS FRESH</h4>
+    <p>PRODUCT WELL PACKAGE</p>
+  </div>
+
+  <div class="feature-box">
+    <div class="icon-circle blue">
+      <img src="Pictures/superior.png" alt="Superior Quality">
+    </div>
+    <h4>SUPERIOR QUALITY</h4>
+    <p>QUALITY PRODUCTS</p>
+  </div>
+  <div class="feature-box">
+    <div class="icon-circle yellow">
+      <img  src="/Pictures/Support.png" alt="Support">
+    </div>
+    <h4>SUPPORT</h4>
+    <p>24/7 SUPPORT</p>
+  </div>
+</section>
+    </main>
+    <footer>
+    <div class="footer-container">
+        <!-- About Section -->
+        <div class="footer-section about">
+            <h3>Vegefoods</h3>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <!-- Menu Section -->
+        <div class="footer-section">
+            <h3>Menu</h3>
+            <ul>
+                <li><a href="#" >Shop</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Journal</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Help Section -->
+        <div class="footer-section">
+            <h3>Help</h3>
+            <ul>
+                <li><a href="#">Shipping Information</a></li>
+                <li><a href="#">Returns & Exchange</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="footer-section">
+            <h3>Have a Question?</h3>
+            <ul>
+                <li><i class="fa fa-map-marker"></i> 203 Fake St. Mountain View, San Francisco, California, USA</li>
+                <li><i class="fa fa-phone"></i> +2 392 3929 210</li>
+                <li><i class="fa fa-envelope"></i> info@yourdomain.com</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="copyright">
+        <p style="color: black;">Copyright ©2025 All rights reserved | This template is made with <i class="fa fa-heart"></i> by <a href="#">Colorlib</a></p>
+    </div>
+</footer>
+</body>
+</html>

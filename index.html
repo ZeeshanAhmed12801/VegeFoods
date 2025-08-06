@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VegeFoods</title>
+    <link rel="stylesheet" href="/css/index.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  
+  </head>
+<body>
+   <header>
+  <!-- Info Top Bar -->
+  <div class="info">
+  <div class="info-container">
+    <div class="text">
+      <i class="fa fa-phone"></i>
+      <span>+1235 2355 98</span>
+    </div>
+    <div class="text">
+      <i class="fa fa-paper-plane"></i>
+      <span>YOUREMAIL@EMAIL.COM</span>
+    </div>
+    <div class="text">
+      <span>3–5 BUSINESS DAYS DELIVERY & FREE RETURNS</span>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Navigation Bar -->
+  <section class="Navbar" style="background-color: white;">
+    <div class="container">
+  <a href="/index.html" class="link">VEGEFOODS</a>
+
+  <button class="menu-toggle"><i class="fas fa-bars"></i> MENU</button>
+
+  <nav class="mobile-nav">
+    <a href="/index.html">HOME</a>
+    <div class="dropdown">
+      <a href="#">SHOP <i class="fas fa-caret-down"></i></a>
+      <div class="dropdown-menu">
+        <a href="/html/shop.html">Shop</a>
+        <a href="/html/wishlist.html">Wishlist</a>
+        <a href="/html/single product.html">Single Product</a>
+        <a href="/html/cart.html">Cart</a>
+        <a href="/html/Checkout.html">Checkout</a>
+      </div>
+    </div>
+    <a href="/html/About.html">ABOUT</a>
+    <a href="/html/Blog.html">BLOG</a>
+    <a href="/html/contact.html">CONTACT</a>
+    <a href="/html/cart.html" class="cart"><i class="fas fa-shopping-cart"></i> [0]</a>
+  </nav>
+
+
+<script>
+  document.querySelector(".menu-toggle").addEventListener("click", function () {
+    document.querySelector(".mobile-nav").classList.toggle("show");
+  });
+</script>
+</div>
+  </section>
+</header>
+<main>
+<section class="background">
+  <div class="background-slider fade-slider">
+    <div class="slide fade active" style="background-image: url('Pictures/bg_2.jpg');">
+      <div class="content">
+        <pre >100% FRESH & ORGANIC FOODS</pre>
+        <p>WE DELIVER ORGANIC VEGETABLES & FRUITS</p>
+        <a href="/index.html" class="view-btn">View Details</a>
+      </div>
+    </div>
+    <div class="slide fade" style="background-image: url('Pictures/bg_1.jpg');">
+      <div class="content">
+        <pre >WE SERVE FRESH VEGETABLES <br>& FRUITS</pre>
+        <p>WE DELIVER ORGANIC VEGETABLES & FRUITS</p>
+        <a href="/index.html" class="view-btn">View Details</a>
+      </div>
+    </div>
+  </div>
+
+</section>
+<script>
+  let current = 0;
+  const slides = document.querySelectorAll(".slide");
+  const total = slides.length;
+
+  setInterval(() => {
+    slides[current].classList.remove("active");
+    current = (current + 1) % total;
+    slides[current].classList.add("active");
+  }, 5000); // Change every 5 seconds
+</script>
+
+<section class="features-section">
+  <div class="feature-box">
+    <div class="icon-circle pink">
+      <img src="/Pictures/free shipping.png" alt="Free Shipping">
+    </div>
+    <h4>FREE SHIPPING</h4>
+    <p>ON ORDER OVER $100</p>
+  </div>
+
+  <div class="feature-box">
+    <div class="icon-circle beige">
+      <img src="Pictures/Always fresh.png" alt="Always Fresh">
+    </div>
+    <h4>ALWAYS FRESH</h4>
+    <p>PRODUCT WELL PACKAGE</p>
+  </div>
+
+  <div class="feature-box">
+    <div class="icon-circle blue">
+      <img src="Pictures/superior.png" alt="Superior Quality">
+    </div>
+    <h4>SUPERIOR QUALITY</h4>
+    <p>QUALITY PRODUCTS</p>
+  </div>
+  <div class="feature-box">
+    <div class="icon-circle yellow">
+      <img  src="/Pictures/Support.png" alt="Support">
+    </div>
+    <h4>SUPPORT</h4>
+    <p>24/7 SUPPORT</p>
+  </div>
+</section>
+<section class="product-section"data-animate>
+        <h1 class="section-title" style="color: #82AE46;"data-animate>Vegetables</h1>
+        <p class="section-subtitle"data-animate>Protect the health of every home</p>
+        <a href="#" class="shop-now-btn"data-animate>Shop now</a>
+        
+
+        <div class="product-grid">
+            <div class="product-card" data-animate data-delay="1">
+                <img src="/Pictures/Fruits.jpg" alt="Fruits" class="product-image">
+                <div class="product-label"><a href="#" class="image-text">Fruits</a></div>
+            </div>
+            <div class="product-card" data-animate data-delay="1">
+                <img src="/Pictures/Juices.jpg" alt="Juices" class="product-image">
+                <div class="product-label"><a href="#" class="image-text">Juices</a></div>
+            </div>
+            <div class="product-card" data-animate data-delay="1">
+                <img src="/Pictures/Vegestables.jpg" alt="Vegetables" class="product-image">
+                <div class="product-label"> <a href="#" class="image-text">Vegetables</a></div>
+            </div>
+            <div class="product-card" data-animate data-delay="1">
+                <img src="/Pictures/Dride.jpg" alt="Dried" class="product-image">
+                <div class="product-label">
+                  <a href="#" class="image-text">Dried </a></div>
+            </div>
+        </div>
+    </section>
+
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          // animate the container/section first
+          entry.target.classList.add("animate-up");
+
+          // animate children with [data-animate]
+          entry.target.querySelectorAll("[data-animate]").forEach(el => {
+            el.classList.add("animate-up");
+          });
+
+          // if product-grid exists inside, stagger its cards
+          const cards = entry.target.querySelectorAll(".product-card[data-animate]");
+          cards.forEach((card, i) => {
+            // small delay override if not using data-delay attribute
+            const delay = card.getAttribute("data-delay") || (i * 100 + 100);
+            card.style.transitionDelay = (typeof delay === "string" ? parseInt(delay) : delay) / 1000 + "s";
+            card.classList.add("animate-up");
+          });
+
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+
+    // Observe the section
+    const section = document.querySelector(".product-section");
+    if (section) observer.observe(section);
+  });
+</script>
+
+</section>
+
+<section class="Featured-products" data-animate>
+  <label class="Testimony-labell" data-animate>Featured products</label>
+  <h2 data-animate>Our Products</h2>
+  <p class="Featured" data-animate>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
+  <div class="grid-container">
+
+  <div class="card" data-animate data-delay="1">
+    <div class="discount-badge">30%</div>
+    <img src="/Pictures/Bell pepper.jpg" alt="Bell Pepper">
+    <h3>BELL PEPPER</h3>
+    <p><span class="old-price">$120.00</span><span class="price">$80.00</span></p>
+  </div>
+
+  <div class="card"data-animate data-delay="1">
+    <img src="/Pictures/Strawberry.jpg" alt="Strawberry">
+    <h3>STRAWBERRY</h3>
+    <p class="price">$120.00</p>
+  </div>
+
+  <div class="card"data-animate data-delay="1">
+    <img src="/Pictures/Green Beans.jpg" alt="Green Beans">
+    <h3>GREEN BEANS</h3>
+    <p class="price">$120.00</p>
+  </div>
+
+  <div class="card"data-animate data-delay="1">
+    <img src="/Pictures/Purple Cabbage.jpg" alt="Purple Cabbage">
+    <h3>PURPLE CABBAGE</h3>
+    <p class="price">$120.00</p>
+  </div>
+
+  <div class="card"data-animate data-delay="1">
+    <div class="discount-badge">30%</div>
+    <img src="/Pictures/Tomatoe.jpg" alt="Tomato">
+    <h3>TOMATO</h3>
+    <p><span class="old-price">$120.00</span><span class="price">$80.00</span></p>
+  </div>
+
+  <div class="card"data-animate data-delay="1">
+    <img src="/Pictures/Brocolli.jpg" alt="Broccoli">
+    <h3>BROCOLLI</h3>
+    <p class="price">$120.00</p>
+  </div>
+
+  <div class="card"data-animate data-delay="1">
+    <img src="/Pictures/Carrots.jpg" alt="Carrots">
+    <h3>CARROTS</h3>
+    <p class="price">$120.00</p>
+  </div>
+
+  <div class="card"data-animate data-delay="1">
+    <img src="/Pictures/Fruit Juice.jpg" alt="Fruit Juice">
+    <h3>FRUIT JUICE</h3>
+    <p class="price">$120.00</p>
+  </div>
+</div>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("animate-up");
+
+          entry.target.querySelectorAll("[data-animate]").forEach(el => {
+            el.classList.add("animate-up");
+          });
+
+          const cards = entry.target.querySelectorAll(".card[data-animate]");
+          cards.forEach((card, i) => {
+            const delay = card.getAttribute("data-delay") || (i * 100 + 100);
+            card.style.transitionDelay = (typeof delay === "string" ? parseInt(delay) : delay) / 1000 + "s";
+            card.classList.add("animate-up");
+          });
+
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll("[data-animate]").forEach(section => {
+      if (section.classList.contains("Featured-products") || section.classList.contains("product-section")) {
+        observer.observe(section);
+      }
+    });
+  });
+</script>
+
+</section>
+
+
+<section class="Deal">
+  <br><br><br><br><br><br><br>
+  <label > Best Price For You</label>
+  <h2 id="Delh2"> Deals of the day</h2>
+  <p class="Dealp">Far far away, behind the word mountains, far from the countries Vokalia<br> and Consonantia</p>
+  <a href="#"><h3 >Spinach</h3></a>
+  <br>
+  <p class="style">$10 now $5 only</p>
+  <div class="countdown-timer">
+  <div class="time-box"><span id="days">00</span><p>DAYS</p></div>
+  <div class="time-box"><span id="hours">00</span><p>HOURS</p></div>
+  <div class="time-box"><span id="minutes">00</span><p>MINUTES</p></div>
+  <div class="time-box"><span id="seconds">00</span><p>SECONDS</p></div>
+</div>
+<script>
+  // Set target date (change this to your desired deal end date)
+  const targetDate = new Date("2025-12-31T23:59:59").getTime();
+
+  const countdown = setInterval(() => {
+    const now = new Date().getTime();
+    const distance = targetDate - now;
+
+    // Time calculations
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((distance / 1000 / 60) % 60);
+    const seconds = Math.floor((distance / 1000) % 60);
+
+    // Update HTML
+    document.getElementById("days").innerText = days > 0 ? days : "00";
+    document.getElementById("hours").innerText = hours > 0 ? hours : "00";
+    document.getElementById("minutes").innerText = minutes > 0 ? minutes : "00";
+    document.getElementById("seconds").innerText = seconds > 0 ? seconds : "00";
+
+    // Stop countdown if expired
+    if (distance < 0) {
+      clearInterval(countdown);
+      document.querySelector(".countdown-timer").innerHTML = "<span style='color: red;'>DEAL ENDED</span>";
+    }
+  }, 1000);
+</script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const dealSection = document.querySelector('.Deal');
+
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          dealSection.classList.add('animate-up');
+          observer.unobserve(dealSection); // Trigger only once
+        }
+      });
+    }, {
+      threshold: 0.2 // Trigger when 20% is visible
+    });
+
+    if (dealSection) {
+      observer.observe(dealSection);
+    }
+  });
+</script>
+
+<br><br><br><br>
+</section>
+<br><br><br><br>
+<section class="Testimony">
+  <label class="Testimony-labell">Testimony</label>
+  <h2 class="our">Our satisfied customer says</h2>
+  <pre class="Featured">Far far away, behind the word mountains, far from the countries Vokalia and 
+            Consonantia, there live the blind texts. Separated they live in</pre>
+            <section class="testimonial-section">
+  <div class="testimonial-slider" id="testimonialSlider">
+    <!-- Group 1 -->
+    <div class="testimonial-group">
+      <div class="testimonial">
+        <img src="/Pictures/customer_2.jpg" alt="customer">
+        <div class="quote">“</div>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. </p>
+        <h4>Garreth Smith</h4>
+        <span>INTERFACE DESIGNER</span>
+      </div>
+      <div class="testimonial">
+        <img src="/Pictures/customer_3.jpg" alt="customer">
+        <div class="quote">“</div>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. </p>
+        <h4>Garreth Smith</h4>
+        <span>UI DESIGNER</span>
+      </div>
+      <div class="testimonial">
+        <img src="/Pictures/customer_1.jpg" alt="customer">
+        <div class="quote">“</div>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. </p>
+        <h4>Garreth Smith</h4>
+        <span>WEB DEVELOPER</span>
+      </div>
+    </div>
+
+    <!-- Group 2 -->
+    <div class="testimonial-group">
+      <div class="testimonial">
+        <img src="/Pictures/customer_2.jpg" alt="customer">
+        <div class="quote">“</div>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. </p>
+        <h4>Garreth Smith</h4>
+        <span>INTERFACE DESIGNER</span>
+      </div>
+      <div class="testimonial">
+        <img src="/Pictures/customer_1.jpg" alt="customer">
+        <div class="quote">“</div>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. </p>
+        <h4>Garreth Smith</h4>
+        <span>SYSTEM ANALYST</span>
+      </div>
+      <div class="testimonial">
+        <img src="/Pictures/customer_1.jpg" alt="customer">
+        <div class="quote">“</div>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. </p>
+        <h4>Garreth Smith</h4>
+        <span>MARKET MANAGER</span>
+      </div>
+    </div>
+  </div>
+  <!-- Pagination Dots -->
+  <div class="dots" id="dotsContainer">
+    <span class="dot active" onclick="showSlide(0)"></span>
+    <span class="dot" onclick="showSlide(1)"></span>
+  </div>
+</section>
+<script>
+  const slider = document.getElementById("testimonialSlider");
+  const dots = document.querySelectorAll(".dot");
+
+  function showSlide(index) {
+    const groupWidth = document.querySelector(".testimonial-group").offsetWidth;
+    slider.style.transform = `translateX(-${index * groupWidth}px)`;
+
+    dots.forEach(dot => dot.classList.remove("active"));
+    dots[index].classList.add("active");
+  }
+
+  // Make it responsive when resized
+  window.addEventListener("resize", () => {
+    const activeIndex = [...dots].findIndex(dot => dot.classList.contains("active"));
+    showSlide(activeIndex);
+  });
+</script>
+</section>
+<br><br><br><br>
+<hr>
+<section class="image">
+ <a href="#"> <img src="/Pictures/partner-1.png" alt="Picture" height="50"></a>
+ <a href="#"> <img src="/Pictures/partner-2.png" alt="Picture" height="50"></a>
+ <a href="#"> <img src="/Pictures/partner-3.png" alt="Picture" height="50"></a>
+ <a href="#"> <img src="/Pictures/partner-4.png" alt="Picture" height="50"></a>
+ <a href="#"> <img src="/Pictures/partner-5.png" alt="Picture" height="50"></a>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const imageSection = document.querySelector('.image');
+
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          imageSection.classList.add('animate-up');
+          observer.unobserve(imageSection); // Trigger only once
+        }
+      });
+    }, {
+      threshold: 0.2 // Trigger when 20% of the section is visible
+    });
+
+    if (imageSection) {
+      observer.observe(imageSection);
+    }
+  });
+</script>
+
+</section>
+<section class="newsletter-section">
+  <div class="newsletter-container">
+    <div class="newsletter-text">
+      <h2>Subscribe to our Newsletter</h2>
+      <p>Get e-mail updates about our latest shops and special offers</p>
+    </div>
+    <form class="newsletter-form">
+      <input type="email" placeholder="Enter email address" required />
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+    <div class="footer-container">
+        <!-- About Section -->
+        <div class="footer-section about">
+            <h3>Vegefoods</h3>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fa fa-twitter"></i></a>
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <!-- Menu Section -->
+        <div class="footer-section">
+            <h3>Menu</h3>
+            <ul>
+                <li><a href="#" >Shop</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Journal</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+        </div>
+
+        <!-- Help Section -->
+        <div class="footer-section">
+            <h3>Help</h3>
+            <ul>
+                <li><a href="#">Shipping Information</a></li>
+                <li><a href="#">Returns & Exchange</a></li>
+                <li><a href="#">Terms & Conditions</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="footer-section">
+            <h3>Have a Question?</h3>
+            <ul>
+                <li><i class="fa fa-map-marker"></i> 203 Fake St. Mountain View, San Francisco, California, USA</li>
+                <li><i class="fa fa-phone"></i> +2 392 3929 210</li>
+                <li><i class="fa fa-envelope"></i> info@yourdomain.com</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="copyright">
+        <p style="color: black;">Copyright ©2025 All rights reserved | This template is made with <i class="fa fa-heart"></i> by <a href="#">Colorlib</a></p>
+    </div>
+</footer>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const featureBoxes = document.querySelectorAll('.feature-box');
+
+    const observer = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry, index) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => {
+            entry.target.classList.add('animate');
+          }, index * 150); // 150ms delay per box
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.2
+    });
+
+    featureBoxes.forEach(box => observer.observe(box));
+  });
+</script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const content = document.querySelector(".content");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            content.classList.add("animate-up");
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+
+    observer.observe(content);
+  });
+</script>
+
+</body>
+</html>
